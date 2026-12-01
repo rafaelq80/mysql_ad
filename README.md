@@ -18,6 +18,7 @@ O objetivo do material é desenvolver, de forma gradual, a capacidade de **ler, 
 | **Tutorial - Modo Dark** | Tutorial de configuração do Modo Dark do editor do MySQL Workbench | 📁 [`wb_dark_theme`](./wb_dark_theme) |
 | **Aula 01** | Criação e seleção de banco de dados; criação de tabelas; inserção, consulta, atualização e exclusão de registros; alteração da estrutura de tabelas; exclusão de tabelas e bancos | 📁 [`aula_01`](./aula_01) |
 | **Aulas 02 e 03** | Exploração de tabelas; `SELECT`; `WHERE`; `ORDER BY`; `LIMIT`; `AS`; operadores aritméticos e de comparação; `AND`, `OR` e `NOT`; `COUNT()`; `IN`, `NOT IN` e `BETWEEN`; tratamento de `NULL`; `LIKE`; Collation | 📁 [`aulas_02_03`](./aulas_02_03) |
+| **Aula 04** | funções de agregação (COUNT, SUM, AVG, MAX, MIN), valores únicos com DISTINCT, arredondamento com ROUND, agrupamento com GROUP BY, filtragem de grupos com HAVING (WHERE × HAVING) e formatação de números e datas (FORMAT, CONCAT, REPLACE, DATE_FORMAT). | 📁 [`aula_04`](./aula_04) |
 
 A tabela será atualizada conforme novas aulas forem adicionadas ao repositório.
 
@@ -27,19 +28,14 @@ A tabela será atualizada conforme novas aulas forem adicionadas ao repositório
 mysql_ad/
 │
 ├── aula_01/
-│   └── aula_01.sql
 │
 ├── aulas_02_03/
-│   └── aula_02_03.sql
+│
+├── aula_04/
 │
 ├── base/
-│   ├── db_vendas.sql
-│   ├── logo_compre_mais.png
-│   └── README.md
 │
 ├── wb_dark_theme/
-│   ├── code_editor.zip
-│   └── README.md
 │
 └── README.md
 ```
