@@ -19,32 +19,14 @@ O objetivo do material é desenvolver, de forma gradual, a capacidade de **ler, 
 | **Aula 01** | Criação e seleção de banco de dados; criação de tabelas; inserção, consulta, atualização e exclusão de registros; alteração da estrutura de tabelas; exclusão de tabelas e bancos | 📁 [`aula_01`](./aula_01) |
 | **Aulas 02 e 03** | Exploração de tabelas; `SELECT`; `WHERE`; `ORDER BY`; `LIMIT`; `AS`; operadores aritméticos e de comparação; `AND`, `OR` e `NOT`; `COUNT()`; `IN`, `NOT IN` e `BETWEEN`; tratamento de `NULL`; `LIKE`; Collation | 📁 [`aulas_02_03`](./aulas_02_03) |
 | **Aula 04** | funções de agregação (COUNT, SUM, AVG, MAX, MIN), valores únicos com DISTINCT, arredondamento com ROUND, agrupamento com GROUP BY, filtragem de grupos com HAVING (WHERE × HAVING) e formatação de números e datas (FORMAT, CONCAT, REPLACE, DATE_FORMAT). | 📁 [`aula_04`](./aula_04) |
+| **Aula 05** | **Laboratório 01 - Entregar no Canvas** | 📁 [`laba_01`](./lab_01) |
+| **Aula 06** | INNER JOIN (só linhas com correspondência nos dois lados), LEFT JOIN e RIGHT JOIN (preserva um dos lados mesmo sem par), ANTI-JOIN com IS NULL (encontrar as linhas sem correspondência) e simulação do FULL JOIN com UNION (o MySQL não tem esse comando pronto). **Extras:** alias de tabela com AS e filtro usando colunas de qualquer tabela da junção. | 📁 [`aula_06`](./aula_06) |
+| **Aula 07** | JOIN combinado com funções de agregação (COUNT, SUM, AVG), GROUP BY       sobre colunas de outras tabelas, rankings com ORDER BY + LIMIT, filtragem de grupos com HAVING, esquema estrela com 2, 3 e 4 tabelas (a nova dimensão dim_calendario), LEFT JOIN + agregação (COUNT(*) vs COUNT(coluna), COALESCE e IFNULL para tratar NULL). | 📁 [`aula_07`](./aula_07) |
+| **Aula 08** | **Laboratório 02 - Entregar no Canvas** | 📁 [`laba_02`](./lab_02) |
+| **Aula 09** | CASE na forma pesquisada (WHEN ... THEN ... ELSE ... END), a ordem das condições (o primeiro WHEN verdadeiro vence), condições compostas com AND, CASE com IN, CASE aninhado, CASE na forma simples dentro do ORDER BY (ordenação personalizada), função IF() e IFNULL() para substituir valores NULL. | 📁 [`aula_09`](./aula_09) |
+| **Aula 10** | Subconsulta escalar no WHERE e no HAVING, IN (subconsulta que devolve uma lista), EXISTS e NOT EXISTS (subconsulta correlacionada e alternativa ao anti-join), UNION para combinar dois rankings e os quantificadores ANY e ALL. | 📁 [`aula_10`](./aula_10) |
 
 A tabela será atualizada conforme novas aulas forem adicionadas ao repositório.
-
-## 🗂️ Estrutura do repositório
-
-```text
-mysql_ad/
-│
-├── aula_01/
-│
-├── aulas_02_03/
-│
-├── aula_04/
-│
-├── base/
-│
-├── lab_01/
-│
-├── lab_02/
-│
-├── wb_dark_theme/
-│
-└── README.md
-```
-
-A estrutura será ampliada conforme novas aulas forem adicionadas.
 
 ## 🐬 Ferramentas
 
