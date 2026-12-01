@@ -95,7 +95,7 @@ SELECT * FROM pedidos;
 -- ---------------------------------------------------------------------
 SELECT clientes.nome_cliente, SUM(pedidos.total) AS total_vendas
 FROM pedidos
-JOIN clientes ON ___ = ___
+INNER JOIN clientes ON ___ = ___
 GROUP BY ___;
 
 
@@ -105,7 +105,7 @@ GROUP BY ___;
 -- ---------------------------------------------------------------------
 SELECT produtos.nome_produto, SUM(pedidos.quantidade) AS quantidade_total
 FROM pedidos
-JOIN produtos ON ___ = ___
+INNER JOIN produtos ON ___ = ___
 GROUP BY ___
 ORDER BY ___ ___
 LIMIT ___;
@@ -117,7 +117,7 @@ LIMIT ___;
 -- ---------------------------------------------------------------------
 SELECT produtos.nome_produto, SUM(pedidos.total) AS receita_total
 FROM pedidos
-JOIN produtos ON ___ = ___
+INNER JOIN produtos ON ___ = ___
 GROUP BY ___;
 
 
@@ -137,7 +137,7 @@ GROUP BY ___;
 -- ---------------------------------------------------------------------
 SELECT clientes.nome_cliente, SUM(___) AS total_vendas
 FROM pedidos
-JOIN clientes ON pedidos.id_cliente = clientes.id_cliente
+INNER JOIN clientes ON pedidos.id_cliente = clientes.id_cliente
 GROUP BY clientes.nome_cliente
 ORDER BY total_vendas DESC
 ___ ___;
