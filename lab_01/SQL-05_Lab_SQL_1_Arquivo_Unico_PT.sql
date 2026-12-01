@@ -1,6 +1,5 @@
 /* =====================================================================
    SQL-05 - Lab SQL - 1  |  GenSocial
-   Arquivo único (substitui table_creation.sql e 1.sql a 8.sql)
    ---------------------------------------------------------------------
    Como usar:
    1) Execute a PARTE 0 (preparação) no MySQL Command Line Client para

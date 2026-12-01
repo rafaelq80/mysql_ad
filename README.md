@@ -35,6 +35,10 @@ mysql_ad/
 │
 ├── base/
 │
+├── lab_01/
+│
+├── lab_02/
+│
 ├── wb_dark_theme/
 │
 └── README.md
